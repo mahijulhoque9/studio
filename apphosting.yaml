@@ -5,3 +5,11 @@ runConfig:
   # Increase this value if you'd like to automatically spin up
   # more instances in response to increased traffic.
   maxInstances: 1
+build:
+  # This tells App Hosting to run the "build" script from your package.json
+  # before deploying your application.
+  run: npm run build
+run:
+  # This tells App Hosting to run the "start" script from your package.json
+  # to start your application.
+  run: npm run start
