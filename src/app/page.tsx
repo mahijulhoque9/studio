@@ -1,3 +1,4 @@
+import { ActionsGrid } from "@/components/actions-grid";
 import { Header } from "@/components/header";
 import { ProfileHero } from "@/components/profile-hero";
 import { TransactionHistory } from "@/components/transaction-history";
@@ -17,8 +18,9 @@ export default function Home() {
             Load Money
           </Button>
         </div>
-        <div className="px-4 pb-8">
+        <div className="px-4 pb-8 space-y-4">
             <TransactionHistory />
+            <ActionsGrid />
         </div>
       </main>
     </div>
