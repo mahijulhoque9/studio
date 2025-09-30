@@ -6,8 +6,8 @@ export function BottomNav() {
   const navItems = [
     { icon: Settings, label: "Settings" },
     { icon: ShoppingBag, label: "Shopping" },
-    { icon: ClipboardList, label: "Orders" },
-    { icon: Users, label: "Referrals" },
+    { icon: ClipboardList, label: "Order" },
+    { icon: Users, label: "Referral Status" },
   ];
 
   return (

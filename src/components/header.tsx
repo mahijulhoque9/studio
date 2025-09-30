@@ -9,7 +9,7 @@ export function Header() {
         <AppLogo className="h-8 w-8" />
         <h1 className="text-lg font-bold text-primary">MY APP NAME</h1>
       </div>
-      <div className='flex items-center gap-4'>
+      <div className='flex items-center gap-2'>
         <div className='text-right'>
             <p className='text-xs font-medium text-muted-foreground'>WALLET BAL: <span className='font-bold text-foreground'>₹200</span></p>
             <p className='text-xs font-medium text-muted-foreground'>REFERRAL BAL: <span className='font-bold text-foreground'>₹200</span></p>
