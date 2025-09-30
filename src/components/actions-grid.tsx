@@ -37,6 +37,7 @@ export function ActionsGrid() {
     { icon: CreditCard, label: "Google Bill Pay" },
     { icon: Flame, label: "Gas Bill" },
     { icon: Router, label: "Broadband" },
+    { icon: Flame, label: "LPG Booking" },
   ];
 
   const ticketActions = [
@@ -63,7 +64,7 @@ export function ActionsGrid() {
         <CardHeader>
           <CardTitle>Bills & Recharges</CardTitle>
         </CardHeader>
-        <CardContent className="grid grid-cols-5 gap-2 md:gap-4">
+        <CardContent className="grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4">
           {billActions.map((action) => (
             <ActionButton key={action.label} {...action} />
           ))}
