@@ -10,6 +10,7 @@ import {
   TrainFront,
   Bed,
   Send,
+  CreditCard,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -33,6 +34,7 @@ export function ActionsGrid() {
   const billActions = [
     { icon: Smartphone, label: "Mobile" },
     { icon: Lightbulb, label: "Electricity" },
+    { icon: CreditCard, label: "Google Bill Pay" },
     { icon: Flame, label: "Gas Bill" },
     { icon: Router, label: "Broadband" },
   ];
@@ -61,7 +63,7 @@ export function ActionsGrid() {
         <CardHeader>
           <CardTitle>Bills & Recharges</CardTitle>
         </CardHeader>
-        <CardContent className="grid grid-cols-4 gap-2 md:gap-4">
+        <CardContent className="grid grid-cols-5 gap-2 md:gap-4">
           {billActions.map((action) => (
             <ActionButton key={action.label} {...action} />
           ))}
