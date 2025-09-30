@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'BAI Wallet',
+  title: 'MY APP NAME',
   description: 'Your modern digital wallet.',
 };
 
