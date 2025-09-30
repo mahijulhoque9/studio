@@ -1,5 +1,4 @@
 import {
-  Banknote,
   Smartphone,
   User,
   Lightbulb,
@@ -47,9 +46,9 @@ export function ActionsGrid() {
     { icon: Router, label: "DTH" },
     { icon: Lightbulb, label: "Electricity" },
     { icon: Flame, label: "Piped Gas" },
-    { icon: Flame, label: "Book Cylinder" },
+    { icon: Flame, label: "LPG Booking" },
     { icon: Smartphone, label: "Mobile Postpaid" },
-    { icon: CreditCard, label: "Google Pay" },
+    { icon: CreditCard, label: "Google Bill Pay" },
     { icon: Router, label: "Broadband" },
     { icon: Cable, label: "Cable TV" },
     { icon: Landmark, label: "Loan EMI" },
@@ -90,7 +89,7 @@ export function ActionsGrid() {
       
       <Card>
         <CardHeader>
-          <CardTitle>Services</CardTitle>
+          <CardTitle>Bills & Recharges</CardTitle>
         </CardHeader>
         <CardContent className="grid grid-cols-4 md:grid-cols-6 gap-2 md:gap-4">
           {billActions.map((action) => (
